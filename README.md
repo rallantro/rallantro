@@ -44,6 +44,19 @@ Atualmente, estou aprofundando meus conhecimentos em:
 
 ## 🚀 Projetos em Destaque
 
+### 🎬 [Obrazo – Gerenciador de Coleções de Entretenimento](https://github.com/rallantro/obrazo)
+
+![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square) ![React](https://img.shields.io/badge/React-20232A?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square)
+
+Aplicação web Full Stack com API REST desenvolvida em .NET 10 para gerenciamento de coleções pessoais de entretenimento. Permite catalogar obras, registrar avaliações, opiniões, status de consumo e datas de visualização, com autenticação e controle de acesso por usuário.
+
+**Destaques:**
+- ASP.NET Core, Entity Framework Core e arquitetura em camadas.
+- SQLite, LINQ e relacionamentos entre entidades.
+- Autenticação JWT e proteção de senhas com BCrypt.
+- DTOs, Data Annotations e injeção de dependência.
+- Interface desenvolvida com React e integração com API REST.
+
 ### 📚 [Sistema de Gerenciamento de Biblioteca](https://github.com/rallantro/Sistema-de-Biblioteca)
 
 ![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
