@@ -27,7 +27,7 @@ Valorizo código organizado, boas práticas de desenvolvimento, aprendizado cont
 - **Testes automatizados:** xUnit.
 - **Autenticação:** JWT.
 - **Front-end:** JavaScript, HTML5, CSS3.
-- **Linguagens e tecnologias complementares:** Java, Python, Unity, Godot e Arduino.
+- **Linguagens e tecnologias complementares:** Java, Python, React, Unity, Godot e Arduino.
 - **Ferramentas:** Git, GitHub, Linux, Visual Studio e VS Code.
 ---
 
