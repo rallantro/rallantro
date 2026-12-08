@@ -1,42 +1,47 @@
 # Olá, eu sou Ronaldo Allan! 👋
 
-### Desenvolvedor Back-end | C# • .NET • SQL Server
+### Desenvolvedor Back-end | C# • .NET • ASP.NET Core
 
-Sou estudante de Bacharelado em Tecnologia da Informação na UNIVESP e desenvolvedor autodidata, com interesse em tecnologia e programação desde a infância.
+Sou desenvolvedor autodidata e estudante de Bacharelado em Tecnologia da Informação na UNIVESP, com interesse em tecnologia e programação desde a infância.
 
-Tenho foco em **desenvolvimento Back-end com C# e .NET**, buscando desenvolver aplicações funcionais, bem estruturadas e sustentáveis. Minha trajetória também inclui reconhecimento nacional por um projeto de tecnologia sustentável, que marcou o início da minha jornada na área.
+Tenho foco em **desenvolvimento Back-end com C# e .NET**, desenvolvendo aplicações com APIs REST, bancos de dados relacionais, autenticação, testes automatizados e arquitetura em camadas.
 
-Atualmente, estou em busca da minha primeira oportunidade profissional como desenvolvedor, onde possa aplicar meus conhecimentos, contribuir com projetos reais e continuar evoluindo tecnicamente.
+Gosto de compreender problemas, explorar possibilidades e transformar ideias em soluções práticas. Valorizo código organizado, boas práticas de desenvolvimento, qualidade de software e aprendizado contínuo.
+
+Atualmente, busco minha primeira oportunidade profissional como desenvolvedor no mercado formal de trabalho, onde possa aplicar meus conhecimentos, contribuir com projetos reais e continuar evoluindo tecnicamente.
 
 ---
 
 ## 🎯 O que me move
 
-Acredito que a tecnologia tem o poder de transformar a rotina das pessoas. Gosto de compreender problemas, explorar possibilidades e transformar ideias em soluções práticas.
+Minha história com a tecnologia começou na minha infância. Minha mãe trabalhava com suporte de TI. Logo, cresci rodeado por computadores, sistemas, códigos e várias coisas que eu não entendia direito quando pequeno. Esse contato despertou em mim uma curiosidade que, com o passar dos anos, se transformou nessa paixão que tenho por desenvolver, criar e aprender sempre coisas novas.
 
-Essa filosofia está presente nos meus projetos: desde sistemas de gerenciamento e bibliotecas de software até aplicações que combinam produtividade, jogos e automação.
+Durante a adolescência, passei a explorar cada vez mais esse universo de forma independente, por meio de cursos, estudando programação por conta própria e até lendo a documentação de uma linguagem quando não entendia direito o que estava dando errado ou o que estava fazendo.
 
-Valorizo código organizado, boas práticas de desenvolvimento, aprendizado contínuo e uma boa experiência para quem utiliza aquilo que construo.
+Isso moldou quem sou hoje. Continuo com essas motivações: a vontade de aprender constantemente, a criatividade, o entusiasmo de sempre pensar em projetos novos e de utilizar meus conhecimentos em tecnologia para solucionar problemas.
 
 ---
 
 ## 💻 Habilidades Técnicas
 
 - **Back-end:** C#, .NET 10, ASP.NET Core, Entity Framework Core.
-- **Bancos de dados:** SQL Server, SQLite, SQL.
-- **Testes automatizados:** xUnit.
-- **Autenticação:** JWT.
-- **Front-end:** JavaScript, HTML5, CSS3.
-- **Linguagens e tecnologias complementares:** Java, Python, React, Unity, Godot e Arduino.
+- **APIs e arquitetura:** REST, arquitetura em camadas, DTOs, injeção de dependência.
+- **Bancos de dados:** SQL Server, SQLite, SQL e LINQ.
+- **Testes automatizados:** xUnit e testes unitários.
+- **Autenticação e segurança:** JWT e BCrypt.
+- **Front-end:** JavaScript, React, HTML5 e CSS3.
+- **Linguagens e tecnologias complementares:** Java, Python, Unity, Godot e Arduino.
 - **Ferramentas:** Git, GitHub, Linux, Visual Studio e VS Code.
+
 ---
 
 ## 📚 Aprendizado Contínuo
 
 Atualmente, estou aprofundando meus conhecimentos em:
 
+- Docker e containerização de aplicações.
+- CI/CD e automação de build e testes com GitHub Actions.
 - Arquitetura e organização de software.
-- Testes unitários e qualidade de código com xUnit.
 - Boas práticas de desenvolvimento com C# e .NET.
 - Desenvolvimento Back-end com Java e Spring Boot.
 
@@ -46,15 +51,17 @@ Atualmente, estou aprofundando meus conhecimentos em:
 
 ### 🎬 [Obrazo – Gerenciador de Coleções de Entretenimento](https://github.com/rallantro/obrazo)
 
-![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square) ![React](https://img.shields.io/badge/React-20232A?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square)
+![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square) ![React](https://img.shields.io/badge/React-20232A?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square) ![xUnit](https://img.shields.io/badge/xUnit-5C2D91?style=flat-square)
 
 Aplicação web Full Stack com API REST desenvolvida em .NET 10 para gerenciamento de coleções pessoais de entretenimento. Permite catalogar obras, registrar avaliações, opiniões, status de consumo e datas de visualização, com autenticação e controle de acesso por usuário.
 
 **Destaques:**
-- ASP.NET Core, Entity Framework Core e arquitetura em camadas.
+- ASP.NET Core e Entity Framework Core.
+- Arquitetura em camadas, com Controllers, Services e acesso a dados.
 - SQLite, LINQ e relacionamentos entre entidades.
+- DTOs, interfaces e injeção de dependência.
 - Autenticação JWT e proteção de senhas com BCrypt.
-- DTOs, Data Annotations e injeção de dependência.
+- **70 testes unitários com xUnit.**
 - Interface desenvolvida com React e integração com API REST.
 
 ### 📚 [Sistema de Gerenciamento de Biblioteca](https://github.com/rallantro/Sistema-de-Biblioteca)
@@ -118,7 +125,7 @@ Reconhecido no **Prêmio ArcelorMittal de Cientista Jovem (2019)**, conquistando
 
 Medalha de Ouro (Local) e Bronze (Nacional), pelo desenvolvimento do projeto ReciclaPET.
 
-**Menção Honrosa em Argumentação — SINU XVII**
+**Menção Verbal em Argumentação — SINU XVII**
 
 Reconhecimento por habilidades de oratória, argumentação e negociação em simulação das Nações Unidas.
 
